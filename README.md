@@ -9,4 +9,4 @@ Screenshots or screen recordings if they help
 Please do not include passwords, API keys, or other secrets in email.
 
 Questions
-For general questions about Let’s Go Captain, use the same address: letsgoisdp@gmail.com.
+For general questions about Let’s Go Pilot, use the same address: letsgoisdp@gmail.com.
